@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Sentinela-logs
-O Sentinela de Logs é um projeto introdutório de cibersegurança que simula a análise de logs de autenticação para identificar comportamentos suspeitos, como tentativas de força bruta.
-=======
 # 🛡️ Sentinela de Logs
 
 ## Descrição
@@ -64,5 +60,3 @@ Possível ataque: Força Bruta
 
 ```bash
 python3 analyzer.py
-
->>>>>>> 41b648e (First realease of Sentinela Logs Script)
