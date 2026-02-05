@@ -1,15 +1,16 @@
 
 tentativas_falhas = {}
 
+# Abre o arquivo e faz a leitura linha por linha
 with open("auth.log", "r") as arquivo:
     for linha in arquivo:
         partes = linha.strip().split()
         
-        print(partes)
-        
+        # Guarda a posição e o índice de ip e status dos logs
         ip = partes[2].split("=")[1]
         status = partes[4].split("=")[1]
         
+        # Caso o mesmo ip tente acessar mais de uma vez, sinal de Brute Force
         if status == "FAIL":
             if ip not in tentativas_falhas:
                 tentativas_falhas[ip] = 1
